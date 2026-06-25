@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fallback theme values. Overwritten at runtime by ThemeProvider based on
+   the active business config so the same build can re-skin instantly. */
+:root {
+  --color-primary: #16a34a;
+  --color-primary-light: #4ade80;
+  --color-primary-dark: #14532d;
+  --color-accent: #facc15;
+  --color-accent-light: #fde047;
+  --color-surface: #0a0a0a;
+  --color-surface-raised: #171717;
+  --color-ink: #fafafa;
+  --color-ink-muted: #a3a3a3;
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+@layer utilities {
+  .bg-hero-gradient {
+    /* Creates a dark fade from left to right, and bottom to top 
+       to ensure the headline and scroll cue remain highly readable */
+    background: linear-gradient(to right, var(--color-surface) 0%, transparent 100%),
+                linear-gradient(to top, var(--color-surface) 0%, transparent 40%);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+/* Thin, theme-tinted scrollbar so the chrome matches the active niche */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 8px;
+}
+
+/* Used by the mobile showcase carousel — scrollable by touch/drag without
+   a visible scrollbar competing with the snap-scroll cards. */
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

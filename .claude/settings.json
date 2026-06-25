@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(npx --yes playwright install chromium --with-deps)",
+      "Bash(curl -s -o /dev/null -w \"dev-server: %{http_code}\\\\n\" http://localhost:5183/sports)",
+      "Bash(npx --yes playwright@1.61.1 install chromium)",
+      "Bash(node \"C:\\\\Users\\\\91811\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\d--stackinnovative-milano-sports\\\\06018bc7-d860-4515-86e2-278aaecf46c8\\\\scratchpad\\\\verify.mjs\")",
+      "Bash(npm init *)",
+      "Bash(powershell -Command \"Stop-Process -Id 8708 -Force\")",
+      "Bash(rm -rf \"C:\\\\Users\\\\91811\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\d--stackinnovative-milano-sports\\\\06018bc7-d860-4515-86e2-278aaecf46c8\\\\scratchpad\\\\node_modules\" \"C:\\\\Users\\\\91811\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\d--stackinnovative-milano-sports\\\\06018bc7-d860-4515-86e2-278aaecf46c8\\\\scratchpad\\\\package.json\" \"C:\\\\Users\\\\91811\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\d--stackinnovative-milano-sports\\\\06018bc7-d860-4515-86e2-278aaecf46c8\\\\scratchpad\\\\package-lock.json\" \"C:\\\\Users\\\\91811\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\d--stackinnovative-milano-sports\\\\06018bc7-d860-4515-86e2-278aaecf46c8\\\\scratchpad\\\\verify.mjs\" 2>&1)",
+      "Bash(curl -sI \"https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1920&auto=format&fit=crop\")",
+      "Bash(netstat -ano)",
+      "Bash(powershell -Command \"Stop-Process -Id 4524 -Force\")",
+      "Bash(curl -sI \"https://images.unsplash.com/photo-1547949003-9792a18a2645?q=80&w=1200&auto=format&fit=crop\")",
+      "Bash(curl -s \"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=600&auto=format&fit=crop\" -o c1.jpg)",
+      "Bash(curl -s \"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=600&auto=format&fit=crop\" -o c2.jpg)",
+      "Bash(curl -s \"https://images.unsplash.com/photo-1571055107559-3e67626fa8be?q=80&w=600&auto=format&fit=crop\" -o c3.jpg)",
+      "Bash(curl -s \"https://images.unsplash.com/photo-1521577352947-9bb58764b69a?q=80&w=600&auto=format&fit=crop\" -o c4.jpg)",
+      "Bash(curl -s \"https://images.unsplash.com/photo-1611923134239-b9be5816e23c?q=80&w=600&auto=format&fit=crop\" -o c5.jpg)",
+      "Bash(powershell -Command \"Stop-Process -Id 13036 -Force\")",
+      "Bash(curl -s -o /dev/null -w \"sports-hero:%{http_code}\\\\n\" \"https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1920&auto=format&fit=crop\")",
+      "Bash(curl -s -o /dev/null -w \"tech-hero:%{http_code}\\\\n\" \"https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1920&auto=format&fit=crop\")",
+      "Bash(powershell -Command \"Stop-Process -Id 22296 -Force\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{size_download}\\\\n\" \"https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1920&auto=format&fit=crop\")",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1920&auto=format&fit=crop\" -o src/assets/hero-sports.jpg)",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1920&auto=format&fit=crop\" -o src/assets/hero-tech.jpg)",
+      "Bash(powershell -Command \"Stop-Process -Id 25152 -Force\")",
+      "Bash(ls -la \"/c/Users/91811/AppData/Local/ms-playwright\" 2>&1)",
+      "Read(//c/Users/91811/AppData/Local/ms-playwright/**)",
+      "Bash(node debug.mjs)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\91811\\AppData\\Local\\Temp\\claude\\d--stackinnovative-milano-sports\\06018bc7-d860-4515-86e2-278aaecf46c8\\scratchpad\\node_modules"
+    ]
+  }
+}
